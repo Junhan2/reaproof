@@ -2,7 +2,7 @@
 
 What changed in each release published to npm, newest first.
 
-## Unreleased (not published yet)
+## 0.9.1 (2026-12-22)
 
 - Says in the JSON of a deployed site what the report says there: the fix cannot take out what a site serves, so turn maps off in the build settings and deploy again (`fixInstead`, beside a `fixCommand` of `null`), the check looked at source maps alone (the last line of `limits`), and what to do next (`next`). 0.9.0 told an agent only that there was no fix command.
 - Knows the paths that newer Rust releases give the crates of the standard library (`/cargo/registry/<hash>/`). They were counted as source files of your own.
