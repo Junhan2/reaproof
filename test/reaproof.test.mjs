@@ -2755,6 +2755,8 @@ test('a program built with Rust is noted for the paths of its own source files, 
     // official builds name them, and as a Rust built from source does, as Homebrew's is.
     `/rustc/${hash}/library/core/src/option.rs`,
     '/rust/deps/gimli-0.32.3/src/read/line.rs',
+    '/cargo/registry/25cdd57fae9f0462/gimli-0.34.0/src/read/line.rs',
+    '.llvm./cargo/registry/25cdd57fae9f0462\\rustc-demangle-0.1.28\\src\\lib.rs',
     // The same, as the official Rust for Windows writes them.
     `/rustc/${hash}/library\\std\\src\\panicking.rs`,
     '/rust/deps\\rustc-demangle-0.1.28\\src\\v0.rs',
